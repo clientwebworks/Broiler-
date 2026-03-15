@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broiler | Forno e Brasa</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome para os ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #110a08;
+            color: #fdfbf7;
+        }
+
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #110a08;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4a373;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b58555;
+        }
+
+        .hero-pattern {
+            background-image: linear-gradient(rgba(17, 10, 8, 0.8), rgba(17, 10, 8, 0.95), #110a08), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#d4a373] selection:text-[#110a08]">
+
+    <!-- NAVBAR FIXA -->
+    <nav class="fixed w-full z-50 bg-[#110a08]/90 backdrop-blur-md border-b border-[#d4a373]/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <i class="fa-solid fa-fire text-[#d4a373] text-2xl"></i>
+                    <span class="font-bold text-2xl tracking-wider font-serif uppercase">
+                        Broiler
+                    </span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#experiencia" class="hover:text-[#d4a373] transition px-3 py-2 rounded-md text-sm font-medium uppercase tracking-wider">A Experiência</a>
+                        <a href="#acessibilidade" class="hover:text-[#d4a373] transition px-3 py-2 rounded-md text-sm font-medium uppercase tracking-wider">Acessibilidade</a>
+                        <a href="#informacoes" class="hover:text-[#d4a373] transition px-3 py-2 rounded-md text-sm font-medium uppercase tracking-wider">Informações</a>
+                        <a href="https://wa.me/5588999186833" target="_blank" class="bg-[#d4a373] hover:bg-[#b58555] text-[#110a08] px-6 py-2.5 rounded-full font-bold transition flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Fazer Pedido
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION COM IMAGEM -->
+    <section class="hero-pattern relative pt-32 pb-20 lg:pt-48 lg:pb-32 flex items-center min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="text-center max-w-3xl mx-auto">
+                
+                <div class="inline-flex items-center gap-2 bg-white/5 border border-[#d4a373]/30 rounded-full px-5 py-2 mb-8 backdrop-blur-sm">
+                    <div class="flex text-[#d4a373] text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span class="text-sm font-medium text-[#e8dfd0]">4.5 (276 avaliações) • Restaurante $$</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-widest mb-4 font-serif uppercase">
+                    Broiler
+                </h1>
+                
+                <h2 class="text-2xl md:text-3xl font-light tracking-[0.4em] mb-8 text-[#d4a373]">
+                    FORNO E BRASA
+                </h2>
+                
+                <p class="mt-4 text-xl text-[#a89f91] mb-12 max-w-2xl mx-auto font-light">
+                    Uma experiência gastronômica sofisticada com um cardápio excepcional e a verdadeira essência da brasa no centro de Quixadá.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/5588999186833" target="_blank" class="bg-[#d4a373] hover:bg-[#b58555] text-[#110a08] px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(212,163,115,0.3)] flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Fazer Pedido
+                    </a>
+                    <a href="#informacoes" class="bg-transparent border-2 border-[#d4a373]/50 hover:border-[#d4a373] hover:text-[#d4a373] text-[#e8dfd0] px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center">
+                        Encontrar Mesa
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS RÁPIDOS -->
+    <section class="py-12 bg-[#1a0f0a] border-y border-[#d4a373]/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-[#d4a373]/10">
+                <div class="px-4">
+                    <i class="fa-solid fa-utensils text-3xl text-[#d4a373] mb-3"></i>
+                    <h3 class="font-semibold text-lg text-[#e8dfd0]">Refeição no Local</h3>
+                    <p class="text-[#a89f91] text-sm mt-1">Almoço e Jantar</p>
+                </div>
+                <div class="px-4">
+                    <i class="fa-solid fa-bag-shopping text-3xl text-[#d4a373] mb-3"></i>
+                    <h3 class="font-semibold text-lg text-[#e8dfd0]">Para Viagem</h3>
+                    <p class="text-[#a89f91] text-sm mt-1">Retirada no veículo</p>
+                </div>
+                <div class="px-4">
+                    <i class="fa-solid fa-car text-3xl text-[#d4a373] mb-3"></i>
+                    <h3 class="font-semibold text-lg text-[#e8dfd0]">Delivery</h3>
+                    <p class="text-[#a89f91] text-sm mt-1">Entrega sem contato</p>
+                </div>
+                <div class="px-4">
+                    <i class="fa-solid fa-wifi text-3xl text-[#d4a373] mb-3"></i>
+                    <h3 class="font-semibold text-lg text-[#e8dfd0]">Wi-Fi Grátis</h3>
+                    <p class="text-[#a89f91] text-sm mt-1">Conectividade total</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTAQUES E ATMOSFERA -->
+    <section id="experiencia" class="py-24 bg-[#110a08]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 font-serif">Por que escolher o <span class="text-[#d4a373]">Broiler</span>?</h2>
+                <p class="text-[#a89f91] text-lg max-w-2xl mx-auto">Um ambiente pensado para todos os momentos, unindo o moderno ao aconchegante, ideal para almoços, jantares e refeições individuais.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-[#1a0f0a] border border-[#d4a373]/10 p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-[#d4a373]/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-fire text-[#d4a373] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-[#e8dfd0]">Atmosfera Única</h3>
+                    <p class="text-[#a89f91] mb-6 min-h-[80px]">Desfrute de um ambiente casual, tranquilo e sofisticado. Possuímos mesas ao ar livre e transmissão de esportes.</p>
+                    <ul class="text-sm text-[#e8dfd0] space-y-3">
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Casual e Moderno (Trendy)</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Mesas ao ar livre</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Aconchegante e Tranquilo</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Esportes</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-[#1a0f0a] border border-[#d4a373]/10 p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-[#d4a373]/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-utensils text-[#d4a373] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-[#e8dfd0]">Cardápio e Bebidas</h3>
+                    <p class="text-[#a89f91] mb-6 min-h-[80px]">Opções deliciosas a qualquer hora. Das porções pequenas à comida noturna, acompanhadas de ótimas bebidas.</p>
+                    <ul class="text-sm text-[#e8dfd0] space-y-3">
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Ótima seleção de bebidas</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Petiscos e pratos saborosos</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Comidas de Happy-hour</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Sobremesas fantásticas</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-[#1a0f0a] border border-[#d4a373]/10 p-8 rounded-2xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-[#d4a373]/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-users text-[#d4a373] text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-[#e8dfd0]">Para Todos</h3>
+                    <p class="text-[#a89f91] mb-6 min-h-[80px]">Estrutura completa para receber famílias, grupos de amigos, turistas e estudantes com conforto e respeito.</p>
+                    <ul class="text-sm text-[#e8dfd0] space-y-3">
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Bom para crianças (Menu infantil)</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Cadeirões e festas de aniversário</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> LGBTQ+ friendly & Espaço seguro</li>
+                        <li><i class="fa-solid fa-check text-[#d4a373] mr-2"></i> Banheiro no local</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACESSIBILIDADE E ESTACIONAMENTO -->
+    <section id="acessibilidade" class="py-20 bg-[#d4a373] text-[#110a08]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 font-serif uppercase">Acessibilidade & Conforto</h2>
+                    <p class="text-[#1a0f0a] font-medium text-lg mb-8">Nós nos preocupamos em oferecer uma experiência incrível para todos. Nossas instalações foram pensadas para o seu conforto.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-wheelchair text-3xl"></i>
+                            <span class="font-bold text-lg">Entrada Acessível</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-wheelchair text-3xl"></i>
+                            <span class="font-bold text-lg">Assentos Acessíveis</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-[#110a08] text-[#fdfbf7] p-10 rounded-3xl shadow-xl">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-3 text-[#d4a373]">
+                        <i class="fa-solid fa-car text-2xl"></i> Estacionamento e Reservas
+                    </h3>
+                    <ul class="space-y-5 text-lg">
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-check text-[#d4a373] mt-1 shrink-0"></i> 
+                            <span>Estacionamento próprio gratuito</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-check text-[#d4a373] mt-1 shrink-0"></i> 
+                            <span>Estacionamento gratuito na rua</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-check text-[#d4a373] mt-1 shrink-0"></i> 
+                            <span>Aceitamos reservas (Recomendado para almoço)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFORMAÇÕES E LOCALIZAÇÃO -->
+    <section id="informacoes" class="py-24 bg-[#110a08]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Info Detalhada -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-10 font-serif">Informações <span class="text-[#d4a373]">Práticas</span></h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-5">
+                            <div class="w-14 h-14 bg-[#1a0f0a] rounded-full flex items-center justify-center shrink-0 border border-[#d4a373]/20">
+                                <i class="fa-solid fa-clock text-[#d4a373] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-[#e8dfd0] mb-1">Horário de Funcionamento</h4>
+                                <p class="text-[#a89f91]">Abre às 11:30</p>
+                                <div class="flex items-center mt-2">
+                                    <span class="w-2 h-2 rounded-full bg-red-500 mr-2 animate-pulse"></span>
+                                    <p class="text-sm font-bold text-red-500 uppercase tracking-wide">Fechado no momento</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-5">
+                            <div class="w-14 h-14 bg-[#1a0f0a] rounded-full flex items-center justify-center shrink-0 border border-[#d4a373]/20">
+                                <i class="fa-solid fa-location-dot text-[#d4a373] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-[#e8dfd0] mb-1">Endereço</h4>
+                                <p class="text-[#a89f91]">R. José de Alencar, 568 - Centro</p>
+                                <p class="text-[#a89f91]">Quixadá - CE, 63900-125</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-5">
+                            <div class="w-14 h-14 bg-[#1a0f0a] rounded-full flex items-center justify-center shrink-0 border border-[#d4a373]/20">
+                                <i class="fa-solid fa-phone text-[#d4a373] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-[#e8dfd0] mb-1">Contato</h4>
+                                <p class="text-[#a89f91] text-lg">(88) 99918-6833</p>
+                                <a href="https://wa.me/5588999186833" target="_blank" class="text-[#d4a373] hover:text-[#e8dfd0] text-sm font-semibold mt-2 inline-flex items-center gap-1 transition-colors">
+                                    Chamar no WhatsApp <i class="fa-solid fa-chevron-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-5">
+                            <div class="w-14 h-14 bg-[#1a0f0a] rounded-full flex items-center justify-center shrink-0 border border-[#d4a373]/20">
+                                <i class="fa-solid fa-credit-card text-[#d4a373] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-[#e8dfd0] mb-1">Formas de Pagamento</h4>
+                                <p class="text-[#a89f91]">Cartões de Crédito, Cartões de Débito e Pagamentos móveis (NFC).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caixa de Ação Rápida -->
+                <div class="bg-[#1a0f0a] p-10 rounded-[2rem] border border-[#d4a373]/20 flex flex-col justify-center text-center relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-[#d4a373]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+                    <div class="absolute bottom-0 left-0 w-64 h-64 bg-[#d4a373]/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+                    
+                    <h3 class="text-3xl font-bold mb-4 relative z-10 font-serif">Bateu a fome?</h3>
+                    <p class="text-[#a89f91] mb-10 relative z-10">Faça sua reserva de mesa, encomende para retirar (Takeaway) ou solicite nosso delivery sem contato.</p>
+                    
+                    <a href="https://wa.me/5588999186833" target="_blank" class="bg-[#d4a373] hover:bg-[#b58555] text-[#110a08] py-4 px-8 rounded-full text-xl font-bold transition duration-300 shadow-[0_10px_30px_rgba(212,163,115,0.2)] hover:shadow-[0_10px_40px_rgba(212,163,115,0.4)] flex items-center justify-center gap-3 relative z-10">
+                        <i class="fa-brands fa-whatsapp text-3xl"></i>
+                        Atendimento Rápido
+                    </a>
+                    
+                    <div class="mt-8 flex items-center justify-center gap-6 text-sm text-[#a89f91] relative z-10">
+                        <a href="https://www.facebook.com/broilerfornoebrasa" target="_blank" class="hover:text-[#d4a373] transition flex items-center gap-2 font-medium">
+                            <i class="fa-brands fa-facebook text-lg"></i> Siga no Facebook
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-[#d4a373]/20 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-3 mb-3">
+                    <i class="fa-solid fa-fire text-[#d4a373] text-xl"></i>
+                    <span class="font-bold text-xl tracking-wider uppercase font-serif">Broiler <span class="text-[#d4a373] text-sm tracking-[0.3em] ml-2">Forno e Brasa</span></span>
+                </div>
+                <p class="text-[#a89f91] text-sm">R. José de Alencar, 568 - Centro, Quixadá - CE</p>
+                <p class="text-[#a89f91] text-sm mt-1">© 2026 Broiler. Todos os direitos reservados.</p>
+            </div>
+            
+            <div class="flex gap-4">
+                <a href="https://wa.me/5588999186833" target="_blank" class="w-12 h-12 bg-[#1a0f0a] border border-[#d4a373]/20 hover:border-[#d4a373] hover:text-[#d4a373] rounded-full flex items-center justify-center transition-colors">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                </a>
+                <a href="https://www.facebook.com/broilerfornoebrasa" target="_blank" class="w-12 h-12 bg-[#1a0f0a] border border-[#d4a373]/20 hover:border-[#d4a373] hover:text-[#d4a373] rounded-full flex items-center justify-center transition-colors">
+                    <i class="fa-brands fa-facebook text-lg"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="https://wa.me/5588999186833" target="_blank" class="fixed bottom-6 right-6 bg-[#d4a373] hover:bg-[#b58555] text-[#110a08] w-16 h-16 rounded-full flex items-center justify-center shadow-[0_4px_20px_rgba(212,163,115,0.4)] hover:scale-110 transition-transform duration-300 z-50 group">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <!-- Ping animation -->
+        <span class="absolute inline-flex h-full w-full rounded-full bg-[#d4a373] opacity-30 group-hover:animate-ping"></span>
+    </a>
+
+</body>
+</html>
